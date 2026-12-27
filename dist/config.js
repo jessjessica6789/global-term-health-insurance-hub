@@ -1,0 +1,1 @@
+window.SITE_CONFIG={"brand": "Term & Health Insurance Hub", "primaryLink": "https://www.policybazaar.com/", "secondaryLink": "https://joinditto.in/", "whatsapp": "919827060887", "promo": "VIP2026INSURE", "adHtml": ""};

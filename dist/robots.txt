@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://global-term-health-insurance-hub.onrender.com/sitemap_index.xml
+Sitemap: https://global-term-health-insurance-hub.onrender.com/feed.xml

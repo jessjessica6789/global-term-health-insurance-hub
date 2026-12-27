@@ -1,0 +1,8 @@
+# Term & Health Insurance Hub
+
+> Illustrative term life and health insurance premium estimates for India. Not advice.
+
+## Key pages
+- [Home](https://global-term-health-insurance-hub.onrender.com/)
+- [All guides](https://global-term-health-insurance-hub.onrender.com/all-guides/page-1.html)
+- [Feed](https://global-term-health-insurance-hub.onrender.com/feed.xml)
